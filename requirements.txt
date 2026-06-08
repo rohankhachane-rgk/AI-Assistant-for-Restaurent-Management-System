@@ -1,0 +1,11 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+rapidfuzz
+customtkinter
+groq
+SpeechRecognition
+pyttsx3
+pyaudio
+xgboost
